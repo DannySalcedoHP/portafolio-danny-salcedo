@@ -1,0 +1,179 @@
+
+.hero {
+  max-width: 1100px;
+  margin: 70px auto 0;
+  padding: 0 20px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  min-height: 350px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.5;
+  font-weight: 500;
+  color: #e5e2e8;
+}
+
+.hero-text h1 span {
+  color: #b76bc9;
+}
+
+.hero-text p {
+  color: #a5a1ad;
+  font-size: 13px;
+  margin: 25px 0;
+  line-height: 1.8;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #b76bc9;
+  color: #e5e2e8;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background: #b76bc9;
+}
+
+.hero-visual {
+  flex: 1;
+  max-width: 400px;
+  height: 280px;
+  position: relative;
+}
+
+.hero-shape {
+  position: absolute;
+  border: 1px solid #b76bc9;
+}
+
+.shape-one {
+  width: 150px;
+  height: 150px;
+  top: 40px;
+  left: 100px;
+  transform: rotate(25deg);
+}
+
+.shape-two {
+  width: 120px;
+  height: 120px;
+  top: 75px;
+  left: 140px;
+  transform: rotate(45deg);
+}
+
+.shape-three {
+  width: 70px;
+  height: 70px;
+  top: 120px;
+  left: 180px;
+  background: #b76bc9;
+  opacity: 0.15;
+}
+
+.hero-decoration {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  color: #b76bc9;
+  font-size: 25px;
+}
+
+.hero-status {
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #77717f;
+  color: #a5a1ad;
+  font-size: 11px;
+}
+
+.hero-status strong {
+  color: #e5e2e8;
+}
+
+.status-square {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #b76bc9;
+  margin-right: 10px;
+}
+
+.hero-socials {
+  position: absolute;
+  left: 20px;
+  top: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: #a5a1ad;
+  font-size: 11px;
+}
+
+.social-line {
+  height: 100px;
+  border-left: 1px solid #77717f;
+}
+
+.hero-quote {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #77717f;
+  text-align: center;
+  color: #e5e2e8;
+  font-size: 13px;
+}
+
+.hero-quote span {
+  display: block;
+  text-align: right;
+  margin-top: 12px;
+  color: #a5a1ad;
+  font-size: 11px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    margin-top: 35px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-visual {
+    width: 100%;
+    align-self: center;
+  }
+
+  .hero-socials {
+    display: none;
+  }
+
+  .hero-quote {
+    margin-top: 30px;
+  }
+}
